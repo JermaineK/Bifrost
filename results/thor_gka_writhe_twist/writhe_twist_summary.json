@@ -1,0 +1,60 @@
+{
+  "s_star": NaN,
+  "Tw_at_s_star": NaN,
+  "Wr_at_s_star": NaN,
+  "pitch_angle_deg": NaN,
+  "all_crossings": [],
+  "proximity": {
+    "e/pi": {
+      "value": 0.8652559794322651,
+      "frac_dist": NaN
+    },
+    "pi/e": {
+      "value": 1.1557273497909217,
+      "frac_dist": NaN
+    },
+    "sqrt(e/pi)": {
+      "value": 0.9301913671026328,
+      "frac_dist": NaN
+    },
+    "1/sqrt2": {
+      "value": 0.7071067811865475,
+      "frac_dist": NaN
+    },
+    "1.0": {
+      "value": 1.0,
+      "frac_dist": NaN
+    },
+    "pi/4": {
+      "value": 0.7853981633974483,
+      "frac_dist": NaN
+    },
+    "sqrt2-1": {
+      "value": 0.41421356237309515,
+      "frac_dist": NaN
+    },
+    "1/e": {
+      "value": 0.36787944117144233,
+      "frac_dist": NaN
+    }
+  },
+  "Tw_range": [
+    0.0010183787313650082,
+    0.029854710047207886
+  ],
+  "Wr_range": [
+    0.40663576136693774,
+    5.158432240672691
+  ],
+  "diff_range": [
+    -5.128577530625483,
+    -0.40561738263557273
+  ],
+  "theta_range": [
+    12.566370614359172,
+    62.83185307179586
+  ],
+  "n_s_values": 40,
+  "n_twist": 600,
+  "n_gauss": 400
+}

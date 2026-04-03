@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/GKA//**)",
+      "Read(//c/GKA/results//**)",
+      "Bash(robocopy \"C:\\\\GKA\" \"C:\\\\Users\\\\jayk9\\\\OneDrive\\\\Documents\\\\GPT\\\\Bifrost\" *.py /NJH /NJS /NDL)",
+      "Bash(cmd.exe /c \"robocopy C:\\\\GKA C:\\\\Users\\\\jayk9\\\\OneDrive\\\\Documents\\\\GPT\\\\Bifrost *.py /NJH /NJS /NDL\")",
+      "Bash(cmd.exe /c \"robocopy C:\\\\GKA C:\\\\Users\\\\jayk9\\\\OneDrive\\\\Documents\\\\GPT\\\\Bifrost *.py\")",
+      "Bash(ls -lh \"C:\\\\Users\\\\jayk9\\\\OneDrive\\\\Documents\\\\GPT\\\\Bifrost\"calc1g*.py)",
+      "Bash(python make_regime_map.py)",
+      "Bash(python calc2_landau_free_energy.py)",
+      "Bash(python calc3_stochastic_rg.py)",
+      "Bash(python calc4_cross_domain.py)",
+      "Bash(grep -E \"\\\\.\\(csv|parquet|json|py\\)$\")",
+      "Bash(python run_borgt_final.py)",
+      "Bash(find /c/Users/jayk9/OneDrive/Documents/GPT/Bifrost/Geometric_Kernel_Algorithm/results -name *.json -o -name *.csv)",
+      "Bash(python3 -c \":*)",
+      "Bash(python -c \"import os; print\\(''\\\\n''.join\\(os.listdir\\(r''C:\\\\Users\\\\jayk9\\\\OneDrive\\\\Documents\\\\GPT\\\\Bifrost\\\\Geometric_Kernel_Algorithm''\\)\\)\\)\")",
+      "Bash(python \"C:\\\\Temp\\\\borgt_fit.py\")",
+      "Bash(python borgt_parity_fit.py)",
+      "Bash(python3:*)"
+    ]
+  }
+}

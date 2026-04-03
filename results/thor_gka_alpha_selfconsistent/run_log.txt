@@ -1,0 +1,139 @@
+
+============================================================
+GPT v94 — Calculation 1b: Self-Consistent Spiral Exponent
+============================================================
+  NOT FOUND: results/thor_gka/spiral_basin_summary.json  [THOR partition function]
+  NOT FOUND: results/thor_gka_alpha/asymptotic_scaling_verification.csv  [Calc 1 scaling]
+
+============================================================
+STAGE A: Fixed-β CoV sweeps
+============================================================
+Fixed-β sweeps:   0%|          | 0/18 [00:00<?, ?it/s]Fixed-β sweeps:   6%|▌         | 1/18 [00:00<00:03,  4.77it/s]Fixed-β sweeps:  11%|█         | 2/18 [00:00<00:03,  4.76it/s]Fixed-β sweeps:  17%|█▋        | 3/18 [00:00<00:03,  4.78it/s]Fixed-β sweeps:  22%|██▏       | 4/18 [00:00<00:02,  4.76it/s]Fixed-β sweeps:  28%|██▊       | 5/18 [00:01<00:02,  4.78it/s]Fixed-β sweeps:  33%|███▎      | 6/18 [00:01<00:02,  4.76it/s]Fixed-β sweeps:  39%|███▉      | 7/18 [00:01<00:02,  4.75it/s]Fixed-β sweeps:  44%|████▍     | 8/18 [00:01<00:02,  4.76it/s]Fixed-β sweeps:  50%|█████     | 9/18 [00:01<00:01,  4.76it/s]Fixed-β sweeps:  56%|█████▌    | 10/18 [00:02<00:01,  4.73it/s]Fixed-β sweeps:  61%|██████    | 11/18 [00:02<00:01,  4.72it/s]Fixed-β sweeps:  67%|██████▋   | 12/18 [00:02<00:01,  4.73it/s]Fixed-β sweeps:  72%|███████▏  | 13/18 [00:02<00:01,  4.73it/s]Fixed-β sweeps:  78%|███████▊  | 14/18 [00:02<00:00,  4.72it/s]Fixed-β sweeps:  83%|████████▎ | 15/18 [00:03<00:00,  4.72it/s]Fixed-β sweeps:  89%|████████▉ | 16/18 [00:03<00:00,  4.74it/s]Fixed-β sweeps:  94%|█████████▍| 17/18 [00:03<00:00,  4.72it/s]Fixed-β sweeps: 100%|██████████| 18/18 [00:03<00:00,  4.73it/s]Fixed-β sweeps: 100%|██████████| 18/18 [00:03<00:00,  4.74it/s]
+  β=1.050: α*(β) = 1.04618, δ* = 0.0038, CoV_min = 0.00069  [BOUNDARY]
+  β=1.080: α*(β) = 1.07628, δ* = 0.0037, CoV_min = 0.00067  [BOUNDARY]
+  β=1.100: α*(β) = 1.09634, δ* = 0.0037, CoV_min = 0.00066  [BOUNDARY]
+  β=1.120: α*(β) = 1.11640, δ* = 0.0036, CoV_min = 0.00065  [BOUNDARY]
+  β=1.140: α*(β) = 1.13647, δ* = 0.0035, CoV_min = 0.00064  [BOUNDARY]
+  β=1.150: α*(β) = 1.14650, δ* = 0.0035, CoV_min = 0.00063  [BOUNDARY]
+  β=1.160: α*(β) = 1.15654, δ* = 0.0035, CoV_min = 0.00062  [BOUNDARY]
+  β=1.170: α*(β) = 1.16657, δ* = 0.0034, CoV_min = 0.00062  [BOUNDARY]
+  β=1.180: α*(β) = 1.17660, δ* = 0.0034, CoV_min = 0.00061  [BOUNDARY]
+  β=1.190: α*(β) = 1.18664, δ* = 0.0034, CoV_min = 0.00060  [BOUNDARY]
+  β=1.200: α*(β) = 1.19667, δ* = 0.0033, CoV_min = 0.00060  [BOUNDARY]
+  β=1.220: α*(β) = 1.21674, δ* = 0.0033, CoV_min = 0.00058  [BOUNDARY]
+  β=1.250: α*(β) = 1.24685, δ* = 0.0031, CoV_min = 0.00056  [BOUNDARY]
+  β=1.280: α*(β) = 1.27696, δ* = 0.0030, CoV_min = 0.00054  [BOUNDARY]
+  β=1.300: α*(β) = 1.29703, δ* = 0.0030, CoV_min = 0.00052  [BOUNDARY]
+  β=1.330: α*(β) = 1.32715, δ* = 0.0029, CoV_min = 0.00050  [BOUNDARY]
+  β=1.360: α*(β) = 1.35726, δ* = 0.0027, CoV_min = 0.00048  [BOUNDARY]
+  β=1.400: α*(β) = 1.39742, δ* = 0.0026, CoV_min = 0.00045  [BOUNDARY]
+
+============================================================
+STAGE B: Self-consistency fixed point
+============================================================
+
+  Interior minima available: 18
+  β range:    [1.050, 1.400]
+  α*(β) range: [1.0462, 1.3974]
+
+  g(β) = α*(β) - β:
+    β=1.050: g = -0.00382  -
+    β=1.080: g = -0.00372  -
+    β=1.100: g = -0.00366  -
+    β=1.120: g = -0.00360  -
+    β=1.140: g = -0.00353  -
+    β=1.150: g = -0.00350  -
+    β=1.160: g = -0.00346  -
+    β=1.170: g = -0.00343  -
+    β=1.180: g = -0.00340  -
+    β=1.190: g = -0.00336  -
+    β=1.200: g = -0.00333  -
+    β=1.220: g = -0.00326  -
+    β=1.250: g = -0.00315  -
+    β=1.280: g = -0.00304  -
+    β=1.300: g = -0.00297  -
+    β=1.330: g = -0.00285  -
+    β=1.360: g = -0.00274  -
+    β=1.400: g = -0.00258  -
+
+  WARNING: No sign change in g(β) = α*(β) - β
+  The self-consistency fixed point may be outside the β range.
+  Extrapolating...
+
+  Self-consistency result:
+    α_SC = β_SC = 1.93850
+    GPT prediction: [1.16, 1.19]
+    Within prediction: NO ✗
+    Extrapolated: True
+
+============================================================
+STAGE C: Stationarity condition at β = β_SC
+============================================================
+
+  At β_SC = 1.93850:
+    α_min = 1.93667  (should ≈ β_SC = 1.93850)
+    δ at minimum = 0.00183
+    CoV_min = 0.00080
+    Self-consistency confirmed: YES ✓
+
+  CoV_drift(δ) ≈ 0.4722 · δ^1.0317
+  CoV_osc(δ)  ≈ 0.0002 · δ^{-0.0100}
+
+  Stationarity condition: c₁p₁·δ^(p₁-1) = c₂p₂·δ^(-p₂-1)
+  → δ* = [c₂p₂/(c₁p₁)]^{1/(p₁+p₂)} = 0.00001
+  → α* = β_SC - δ* = 1.93850
+  Within GPT prediction [1.16,1.19]: NO ✗
+
+============================================================
+STAGE D: Sensitivity analysis
+============================================================
+
+  (a) s-sensitivity:
+    s=0.010: insufficient interior minima
+    s=0.020: insufficient interior minima
+    s=0.030: insufficient interior minima
+    s=0.050: insufficient interior minima
+    s=0.080: insufficient interior minima
+  s-sensitivity: mean α_SC = nan ± nan
+
+  (b) θ-window sensitivity:
+    θ ∈ [4π, 20π]: insufficient data
+    θ ∈ [4π, 30π]: insufficient data
+    θ ∈ [6π, 20π]: insufficient data
+    θ ∈ [8π, 40π]: insufficient data
+  θ-window sensitivity: mean α_SC = nan ± nan
+
+  (c) Bootstrap (N=200 resamples):
+  Bootstrap: α_SC = 1.20642 ± 0.09813
+  95% CI: [1.05209, 1.39339]
+  95% CI contains GPT centre (1.175): YES ✓
+
+============================================================
+Generating outputs
+============================================================
+  Saved: results\thor_gka_alpha_selfconsistent\figB_self_consistency.pdf
+  Saved: results\thor_gka_alpha_selfconsistent\figC_stationarity_at_SC.pdf
+  Saved: results\thor_gka_alpha_selfconsistent\figD_sensitivity.pdf
+  Saved: results\thor_gka_alpha_selfconsistent\alpha_SC_table.tex
+  Saved: results\thor_gka_alpha_selfconsistent\alpha_SC_summary.json
+  Saved: results\thor_gka_alpha_selfconsistent\alpha_star_of_beta.csv
+
+============================================================
+FINAL REPORT
+============================================================
+
+  Self-consistent exponent:     α_SC = 1.93850
+  GPT prediction:               [1.16, 1.19]
+  Within prediction:            NO ✗
+
+  Stationarity condition:
+    c₁p₁·δ^(p₁-1) = c₂p₂·δ^(-p₂-1)
+    c₁=0.4722, p₁=1.0317, c₂=0.0002, p₂=0.0100
+    Analytical α*: 1.93850
+
+  Bootstrap 95% CI:  [1.05209, 1.39339]
+  s-sensitivity σ:   nan
+  θ-window σ:        nan
+
+  All outputs: C:\GKA\results\thor_gka_alpha_selfconsistent
+============================================================

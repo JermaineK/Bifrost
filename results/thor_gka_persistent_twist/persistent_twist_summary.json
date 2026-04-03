@@ -1,0 +1,22 @@
+{
+  "basin_area_fraction": 0.148889,
+  "basin_alpha_range": [
+    0.5,
+    1.0593
+  ],
+  "basin_beta_range": [
+    0.9576,
+    2.0
+  ],
+  "alpha_star_in_basin": false,
+  "alpha_star_sign_stable": 1.0,
+  "alpha_star_cov": 1.1134,
+  "alpha_1_in_basin": false,
+  "alpha_1_sign_stable": 1.0,
+  "alpha_1_cov": 1.0312,
+  "deepest_basin_point": [
+    0.5,
+    1.4407
+  ],
+  "deepest_basin_cov": 0.227391
+}

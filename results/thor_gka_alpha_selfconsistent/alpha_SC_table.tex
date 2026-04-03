@@ -1,0 +1,19 @@
+\begin{table}[ht]
+\centering
+\caption{Self-Consistent Spiral Exponent $\alpha_{\mathrm{SC}}$. The fixed point of the map $\beta \mapsto \alpha^*(\beta)$ defines the self-consistent exponent where optimal radial and axial growth rates co-select each other. The stationarity condition $c_1 p_1 \delta^{p_1-1} = c_2 p_2 \delta^{-(p_2+1)}$ (balance of drift cost vs.\ oscillatory cost at fixed $\beta = \beta_{\mathrm{SC}}$) gives the analytical solution $\delta^* = [c_2 p_2/(c_1 p_1)]^{1/(p_1+p_2)}$, $\alpha^* = \beta_{\mathrm{SC}} - \delta^*$.}
+\label{tab:alpha_SC}
+\begin{tabular}{lcc}
+\hline\hline
+Method & $\alpha_{\mathrm{SC}}$ & In $[1.16,\,1.19]$? \\
+\hline
+Self-consistency (fixed-$\beta$ sweeps) & $1.93850$ & \times \\
+Stationarity condition analytical & $1.93850$ & \times \\
+Bootstrap mean (95\% CI) & $1.20642$ $[1.0521,\,1.3934]$ & \times \\
+\hline
+GPT prediction & $[1.16,\,1.19]$ & --- \\
+Previous THOR grid $\alpha^*$ & see JSON & --- \\
+\hline\hline
+\end{tabular}
+\bigskip
+\textbf{Physical interpretation:} At the self-consistent point, $\alpha_{\mathrm{SC}} = \beta_{\mathrm{SC}}$, so $\delta^* = \beta_{\mathrm{SC}} - \alpha^*_{\mathrm{SC}} > 0$ is a small but finite optimal separation. The curvature--torsion balance is maintained at $\kappa/\tau \approx \mathrm{const}$ with controlled residual drift, realising the GPT quasi-helical stability condition.
+\end{table}

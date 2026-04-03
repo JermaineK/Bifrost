@@ -1,0 +1,14 @@
+{
+  "cov_tau_at_alpha1": 1.03389,
+  "cov_tau_at_alphastar": 1.127343,
+  "cov_ratio_at_alpha1": 0.386411,
+  "cov_ratio_at_alphastar": 0.386273,
+  "min_cov_tau_point": [
+    0.5,
+    1.4494
+  ],
+  "min_cov_tau_value": 0.227282,
+  "min_cov_tau_on_diagonal": 0.5,
+  "min_cov_ratio_on_diagonal": 2.0,
+  "do_minima_coincide": false
+}

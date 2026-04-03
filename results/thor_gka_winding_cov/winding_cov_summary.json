@@ -1,0 +1,129 @@
+{
+  "calc": "1e-v2",
+  "description": "Cross-scale winding consistency on beta=alpha manifold",
+  "manifold_entering_from": "Calc 1d: beta=alpha (CoV(phi)=0)",
+  "theta_range": [
+    12.566370614359172,
+    62.83185307179586
+  ],
+  "n_theta": 2000,
+  "quantities": {
+    "w_theta": "1/|r'(theta)| = theta^(1-alpha)/sqrt(alpha^2*(1+s^2)+theta^2)",
+    "t_theta": "1/(2*pi*alpha*theta^(alpha-1))",
+    "t_asymptotic": "theta^(1-alpha)/(2*pi*alpha)",
+    "w_asymptotic": "theta^(-alpha) for large theta"
+  },
+  "cov_t": {
+    "exact_zero": "alpha=1 (t=1/(2*pi)=constant)",
+    "s_independent": true,
+    "monotone_in_abs_alpha_minus_1": true,
+    "values": {
+      "alpha_1": 1.7439342490043161e-16,
+      "alpha_eopi": 0.057897673149872354,
+      "alpha_pioe": 0.06928955003462774,
+      "alpha_08": 0.08524836366342484,
+      "alpha_09": 0.04315198680027808
+    }
+  },
+  "cov_w": {
+    "structure": "Strictly monotone decreasing in alpha AND in s \u2014 no interior minimum",
+    "no_interior_min": true,
+    "s_effect_at_alpha1": 0.021376824087996127,
+    "s_effect_relative": 0.04614604138691635,
+    "values_s1": {
+      "alpha_1": 0.4837080434421109,
+      "alpha_eopi": 0.4137498542852589,
+      "alpha_pioe": 0.5659058559038417,
+      "alpha_08": 0.3803112988982837
+    }
+  },
+  "equal_cov_crossing": {
+    "condition": "CoV(w) = CoV(t)",
+    "exists_in_range_s1": false,
+    "alpha_crossing_s1": null,
+    "note": "CoV(w) >> CoV(t) everywhere in alpha=[0.8,1.5]; no crossing \u2014 w dominates"
+  },
+  "combined_result": {
+    "from_calc_1d": "beta = alpha (pitch angle scale invariance)",
+    "from_calc_1e": "alpha = 1 (turns-per-radial scale invariance, exact zero of CoV(t))",
+    "together": "alpha = beta = 1",
+    "spiral_type": "3D Archimedean: r(theta)=(theta*cos(theta), theta*sin(theta), s*theta)",
+    "properties": {
+      "phi": "arctan(s) = constant pitch angle",
+      "t": "1/(2*pi) = constant turns per unit radial distance",
+      "R": "R = theta grows linearly with theta"
+    },
+    "remaining_free_parameter": "s  (determines pitch angle phi=arctan(s))",
+    "what_selects_s": "Not determined by CoV(w) or CoV(t) \u2014 need a third condition"
+  },
+  "natural_constants": {
+    "pi_over_e": 1.1557273497909217,
+    "e_over_pi": 0.8652559794322651,
+    "verdict": "Neither pi/e nor e/pi minimizes any winding CoV. The exact minimum of CoV(t) is alpha=1, not alpha=pi/e or e/pi. CoV(w) has no interior minimum in the range."
+  },
+  "reference_table": [
+    {
+      "label": "alpha=1 (Archimedean/exact)",
+      "alpha": 1.0,
+      "s": 1.0,
+      "CoV_w": 0.4837080434421109,
+      "CoV_t": 1.7439342490043161e-16
+    },
+    {
+      "label": "alpha=1, s=e/pi",
+      "alpha": 1.0,
+      "s": 0.8652559794322651,
+      "CoV_w": 0.4839389251672209,
+      "CoV_t": 1.7439342490043161e-16
+    },
+    {
+      "label": "alpha=e/pi, s=e/pi",
+      "alpha": 0.8652559794322651,
+      "s": 0.8652559794322651,
+      "CoV_w": 0.41391486487780527,
+      "CoV_t": 0.057897673149872354
+    },
+    {
+      "label": "alpha=e/pi, s=1",
+      "alpha": 0.8652559794322651,
+      "s": 1.0,
+      "CoV_w": 0.4137498542852589,
+      "CoV_t": 0.057897673149872354
+    },
+    {
+      "label": "alpha=pi/e, s=e/pi",
+      "alpha": 1.1557273497909217,
+      "s": 0.8652559794322651,
+      "CoV_w": 0.5662297567648155,
+      "CoV_t": 0.06928955003462774
+    },
+    {
+      "label": "alpha=pi/e, s=1",
+      "alpha": 1.1557273497909217,
+      "s": 1.0,
+      "CoV_w": 0.5659058559038417,
+      "CoV_t": 0.06928955003462774
+    },
+    {
+      "label": "alpha=0.80, s=1",
+      "alpha": 0.8,
+      "s": 1.0,
+      "CoV_w": 0.3803112988982837,
+      "CoV_t": 0.08524836366342484
+    },
+    {
+      "label": "alpha=0.90, s=1",
+      "alpha": 0.9,
+      "s": 1.0,
+      "CoV_w": 0.43167493160905557,
+      "CoV_t": 0.04315198680027808
+    },
+    {
+      "label": "alpha=0.95, s=1",
+      "alpha": 0.95,
+      "s": 1.0,
+      "CoV_w": 0.45761203021553365,
+      "CoV_t": 0.02170781600734186
+    }
+  ]
+}

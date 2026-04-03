@@ -1,0 +1,61 @@
+{
+  "fixed_points": [
+    {
+      "p_bar": 0.016106776171828444,
+      "psi_equiv": -0.9677864476563431,
+      "k_phi": 83.18184048318355,
+      "classification": "stable",
+      "delta_b_mean": 1.9677864476563431
+    },
+    {
+      "p_bar": 0.4838932238281715,
+      "psi_equiv": -0.03221355234365697,
+      "k_phi": -43.633506653068096,
+      "classification": "unstable",
+      "delta_b_mean": 1.032213552343657
+    },
+    {
+      "p_bar": 1.0,
+      "psi_equiv": 1.0,
+      "k_phi": 91.77416691505772,
+      "classification": "stable",
+      "delta_b_mean": 0.0
+    }
+  ],
+  "lyapunov_stable_A": 83.18184048318355,
+  "lyapunov_stable_B": 91.77416691505772,
+  "lyapunov_unstable": -43.633506653068096,
+  "T_geom": 0.09052616308767646,
+  "D_p": 0.1810523261753529,
+  "gamma_p": -1.0,
+  "sigma2_p_star": 0.09052616308767646,
+  "C_T": 1.0,
+  "fraction_to_phase_B": 0.5,
+  "fraction_to_phase_A": 0.5,
+  "mean_crossing_time_ell": null,
+  "n_crossed_saddle": 0,
+  "var_log_eta_slope": -0.0018510985567310244,
+  "delta_b_A": 1.9677864476563431,
+  "delta_b_B": 0.0,
+  "var_delta_b": 0.3621046523507058,
+  "sd_delta_b": 0.6017513210211556,
+  "p_bar_A": 0.016106776171828444,
+  "p_bar_B": 1.0,
+  "p_bar_saddle": 0.4838932238281715,
+  "psi_A_from_fp": -0.9677864476563431,
+  "psi_B_from_fp": 1.0,
+  "psi_saddle_from_fp": -0.03221355234365697,
+  "psi_A_calc2": -0.9677864476563433,
+  "psi_B_calc2": 1.0000000000000002,
+  "p_bar_A_theory": 0.016106776171828374,
+  "p_bar_B_theory": 1.0,
+  "alpha1": 0.1,
+  "Delta_hat": 1.9,
+  "C_n": 1.0,
+  "n_trajectories": 500,
+  "n_steps": 2000,
+  "dl": 0.01,
+  "ell_max": 20.0,
+  "n_traj_from_A": 250,
+  "n_traj_from_B": 250
+}

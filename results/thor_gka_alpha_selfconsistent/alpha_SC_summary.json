@@ -1,0 +1,86 @@
+{
+  "metadata": {
+    "gpt_version": "v94",
+    "script": "thor_gka_alpha_selfconsistent.py",
+    "description": "Self-consistent spiral exponent via fixed-\u03b2 CoV minimisation",
+    "depends_on": [
+      "Calculation_1_alpha_stationarity"
+    ],
+    "corrected_scalings": {
+      "kappa": "theta^{-alpha}",
+      "tau": "s*(beta-alpha)*theta^{-(1+alpha-delta)}",
+      "R": "[alpha/s*(beta-alpha)]*theta^{-delta}",
+      "source": "Verified numerically in Calculation 1 (R2=1.000000)"
+    }
+  },
+  "self_consistency": {
+    "alpha_SC": 1.9385045082722039,
+    "beta_SC": 1.9385045082722039,
+    "gpt_prediction_lo": 1.16,
+    "gpt_prediction_hi": 1.19,
+    "within_prediction": false,
+    "method": "fixed_point_of_alpha_star_beta_map",
+    "betas": [
+      1.05,
+      1.08,
+      1.1,
+      1.12,
+      1.14,
+      1.15,
+      1.16,
+      1.17,
+      1.18,
+      1.19,
+      1.2,
+      1.22,
+      1.25,
+      1.28,
+      1.3,
+      1.33,
+      1.36,
+      1.4
+    ],
+    "alpha_stars": [
+      1.0461845207233607,
+      1.0762771581899602,
+      1.0963403330405521,
+      1.1164046518893496,
+      1.1364701162064461,
+      1.146503293607255,
+      1.1565366980966363,
+      1.1665703812427186,
+      1.1766043517786835,
+      1.1866385964555652,
+      1.1966731231737755,
+      1.2167430292860948,
+      1.246850031519167,
+      1.2769595429597422,
+      1.2970341415045787,
+      1.3271476405534532,
+      1.3572638727095576,
+      1.3974229931674877
+    ]
+  },
+  "stationarity": {
+    "equation": "c1*p1*delta^(p1-1) = c2*p2*delta^(-(p2+1))",
+    "solution": "delta* = [c2*p2/(c1*p1)]^(1/(p1+p2))",
+    "c1": 0.4721963342349675,
+    "p1": 1.0316847206161988,
+    "c2": 0.00015219599444258022,
+    "p2": 0.010000000000015602,
+    "delta_star": 5.188428857463267e-06,
+    "alpha_star_analytic": 1.9384993198433464
+  },
+  "sensitivity": {
+    "s_mean": NaN,
+    "s_std": NaN,
+    "window_mean": NaN,
+    "window_std": NaN,
+    "bootstrap_ci": [
+      1.0520948327686008,
+      1.3933877015305969
+    ],
+    "bootstrap_mean": 1.2064151296354615,
+    "ci_contains_1175": true
+  }
+}

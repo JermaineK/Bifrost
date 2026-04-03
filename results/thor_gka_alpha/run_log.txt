@@ -1,0 +1,112 @@
+
+============================================================
+GPT v94 — alpha* Stationarity Condition Derivation
+============================================================
+  No previous results found; using GPT midpoint as reference
+
+============================================================
+STAGE A: Asymptotic scaling verification
+============================================================
+  Testing 20 α values × 6 δ values
+Asymptotic fit:   0%|          | 0/20 [00:00<?, ?it/s]Asymptotic fit:  55%|█████▌    | 11/20 [00:00<00:00, 102.53it/s]Asymptotic fit: 100%|██████████| 20/20 [00:00<00:00, 103.58it/s]
+
+  κ scaling: mean(γ_κ_numerical) = -1.2001
+            mean(γ_κ_GPT)       = -2.2000
+            mean error          = 0.9999
+            R² range            = [1.0000, 1.0000]
+
+  τ scaling: mean(γ_τ_numerical) = -2.1675
+            mean(γ_τ_GPT)       = -0.9673
+            mean error          = -1.2002
+            R² range            = [1.0000, 1.0000]
+
+  R scaling (γ_R = -1 + γ_κ - γ_τ):
+            numerical: -0.0325
+            GPT Eq 17: -2.2327
+
+  Saved: results/thor_gka_alpha/asymptotic_scaling_verification.csv
+
+============================================================
+STAGE B: CoV decomposition sweep
+============================================================
+δ sweep:   0%|          | 0/6 [00:00<?, ?it/s]δ sweep:  17%|█▋        | 1/6 [00:00<00:03,  1.48it/s]δ sweep:  33%|███▎      | 2/6 [00:01<00:02,  1.48it/s]δ sweep:  50%|█████     | 3/6 [00:02<00:02,  1.49it/s]δ sweep:  67%|██████▋   | 4/6 [00:02<00:01,  1.47it/s]δ sweep:  83%|████████▎ | 5/6 [00:03<00:00,  1.46it/s]δ sweep: 100%|██████████| 6/6 [00:04<00:00,  1.45it/s]δ sweep: 100%|██████████| 6/6 [00:04<00:00,  1.46it/s]
+  δ=0.001: α*(numerical) = 1.40000, CoV_min = 0.00082
+  δ=0.005: α*(numerical) = 1.00000, CoV_min = 0.00085
+  δ=0.010: α*(numerical) = 1.00000, CoV_min = 0.00276
+  δ=0.030: α*(numerical) = 1.00000, CoV_min = 0.01151
+  δ=0.050: α*(numerical) = 1.00000, CoV_min = 0.02038
+  δ=0.100: α*(numerical) = 1.00000, CoV_min = 0.04274
+
+============================================================
+STAGE C: Stationarity condition derivation
+============================================================
+
+  δ = 0.001:
+    α*(numerical gradient)      = 1.40000
+    α*(analytical stationarity) = nan
+    Drift fit: c₁=0.0010, d₁=2.2530, p₁=0.0000
+    Osc fit:   c₂=0.0007, p₂=1.3421
+
+  δ = 0.005:
+    α*(numerical gradient)      = 1.00000
+    α*(analytical stationarity) = nan
+    Drift fit: c₁=0.0005, d₁=0.0000, p₁=2.4652
+    Osc fit:   c₂=0.0007, p₂=1.3550
+
+  δ = 0.010:
+    α*(numerical gradient)      = 1.00000
+    α*(analytical stationarity) = nan
+    Drift fit: c₁=0.0000, d₁=5.0000, p₁=3.2111
+    Osc fit:   c₂=0.0007, p₂=1.3715
+
+  δ = 0.030:
+    α*(numerical gradient)      = 1.00000
+    α*(analytical stationarity) = nan
+    Drift fit: c₁=0.0027, d₁=4.9871, p₁=0.8044
+    Osc fit:   c₂=0.0007, p₂=1.4413
+
+  δ = 0.050:
+    α*(numerical gradient)      = 1.00000
+    α*(analytical stationarity) = nan
+    Drift fit: c₁=0.0089, d₁=4.9999, p₁=0.4615
+    Osc fit:   c₂=0.0007, p₂=1.5175
+
+  δ = 0.100:
+    α*(numerical gradient)      = 1.00000
+    α*(analytical stationarity) = nan
+    Drift fit: c₁=0.0287, d₁=4.9690, p₁=0.2226
+    Osc fit:   c₂=0.0006, p₂=1.7428
+  Insufficient valid results for extrapolation
+
+============================================================
+Generating outputs
+============================================================
+  Saved: results/thor_gka_alpha/figA_asymptotic_scaling.pdf
+  Saved: results/thor_gka_alpha/figB_CoV_decomposition.pdf
+  Saved: results/thor_gka_alpha/figC_stationarity.pdf
+  Saved: results/thor_gka_alpha/figD_gradient_field.pdf
+  Saved: results/thor_gka_alpha/alpha_stationarity_table.tex
+  Saved: results/thor_gka_alpha/alpha_stationarity_summary.json
+
+============================================================
+FINAL REPORT
+============================================================
+
+  Previous grid alpha*:              1.17500
+  Previous Gibbs alpha*:             1.16500
+  Stationarity extrapolated alpha*:  nan
+  GPT prediction:                [1.16, 1.19]
+
+  GPT Eq. 15 (kappa scaling) verified:  NO -- see CSV
+  Stationarity alpha* within [1.16,1.19]: NO
+  Valid stationarity fits:           0/6
+
+  Stationarity equation:
+    c1*p1*(alpha*+d1)^(p1-1) = c2*p2*alpha*^(-p2-1)
+    (balance: power-law drift vs oscillatory averaging)
+
+  Per-delta results:
+
+============================================================
+All outputs in: /sessions/awesome-admiring-ride/results/thor_gka_alpha
+============================================================

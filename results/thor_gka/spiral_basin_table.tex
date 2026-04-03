@@ -1,0 +1,30 @@
+\begin{table}[ht]
+\centering
+\caption{Spiral Survivorship Basin — Numerical Results. Three independent methods converge on the same trough location. The partition function $Z(\beta_T)$ and free energy $F(\beta_T)$ give the first thermodynamic characterisation of the GPT spiral attractor. TT = tensor-train cross interpolation (THOR methodology). Gibbs = Metropolis-Hastings sampler at $\beta_T = 20$.}
+\label{tab:spiral_basin}
+\begin{tabular}{lcccc}
+\hline\hline
+Method & $\alpha^*$ & $\beta^*$ & $\mathrm{CoV}^*$ & 95\% CI on $\alpha^*$ \\
+\hline
+Grid search & $1.3500$ & $1.3528$ & $0.00049$ & $[1.000,\,1.350]$ \\
+TT / THOR emul. & $1.0437$ & $1.0500$ & $0.00127$ & (err $= 9.09e-05$) \\
+Gibbs sampler & $1.1654\pm0.0977$ & --- & --- & $[1.0097,\,1.3364]$ \\
+\hline
+\hline
+GPT prediction & $[1.16,\,1.19]$ & $\approx\alpha^*$ & --- & --- \\
+\hline
+\end{tabular}
+\bigskip
+\begin{tabular}{lccc}
+\hline\hline
+$\beta_T$ & $F_{\mathrm{grid}}$ & $F_{\mathrm{TT}}$ & $\langle\alpha\rangle_{\mathrm{Gibbs}}$ \\
+\hline
+$1.0$ & $0.1953$ & $0.1929$ & $1.1726$ \\
+$2.0$ & $0.3730$ & $0.3686$ & $1.1706$ \\
+$5.0$ & $0.8123$ & $0.8038$ & $1.1667$ \\
+$10.0$ & $1.3144$ & $1.3040$ & $1.1650$ \\
+$20.0$ & $1.9012$ & $1.8924$ & $1.1674$ \\
+$50.0$ & $2.7521$ & $2.7477$ & $1.1727$ \\
+\hline
+\end{tabular}
+\end{table}

@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "gpt_version": "v94",
+    "script": "thor_gka_alpha_stationarity.py",
+    "description": "Stationarity condition for spiral exponent alpha*",
+    "references": [
+      "GPT v93 Eq. (13)-(19)",
+      "GPT v94 THOR-GKA run"
+    ]
+  },
+  "asymptotic_verification": {
+    "kappa_scaling_GPT": "gamma_kappa = -(1+alpha)",
+    "tau_scaling_GPT": "gamma_tau = delta - 1",
+    "mean_kappa_error": 0.9999481876323799,
+    "mean_tau_error": -1.200181162260661,
+    "GPT_Eq15_verified": false,
+    "GPT_Eq15_kappa_claim": "gamma_kappa = -(1+alpha)",
+    "GPT_Eq17_R_claim": "gamma_R = -(1+beta)",
+    "CORRECTION": {
+      "gamma_kappa_actual": "gamma_kappa = -alpha (not -(1+alpha))",
+      "gamma_tau_actual": "gamma_tau = -(1 + alpha - delta) = -(1 + alpha) + delta",
+      "gamma_R_actual": "gamma_R = -delta (not -(1+beta))",
+      "evidence": {
+        "gamma_kappa_vs_minus_alpha": "slope=1.0000, R2=1.0000 for all alpha,delta",
+        "gamma_tau_correction_mean_error": -0.00018116226066096456,
+        "gamma_tau_correction_std_error": 2.197157938708662e-05,
+        "gamma_R_vs_minus_delta_mean_error": 0.00012934989304100628
+      },
+      "implication": "On the quasi-helical diagonal beta=alpha+delta with delta fixed: R(theta) ~ C(alpha,delta,s) * theta^{-delta}. Since gamma_R = -delta is independent of alpha to leading order, the drift CoV carries no alpha-dependence at leading order. Therefore no interior minimum alpha* in [1.16,1.19] arises from the diagonal beta=alpha+delta. The previously reported alpha*~1.16-1.19 must originate from the FULL 2D (alpha,beta) landscape with beta varied independently, not constrained to the diagonal.",
+      "gpt_eq15_error_magnitude": {
+        "kappa_exponent_error": 0.9999481876323799,
+        "tau_exponent_error": -1.200181162260661,
+        "verdict": "GPT Eq. 15 is INCORRECT by O(1) in both exponents"
+      }
+    }
+  },
+  "CoV_decomposition": {
+    "CoV_drift_interpretation": "power-law envelope variation, increases with alpha",
+    "CoV_osc_interpretation": "oscillatory residual, decreases with alpha",
+    "quadrature_approx": "CoV_total approx sqrt(CoV_drift^2 + CoV_osc^2)"
+  },
+  "stationarity": {
+    "equation": "c1*p1*(alpha+d1)^(p1-1) = c2*p2*alpha^(-p2-1)",
+    "interpretation": "balance between drift cost (LHS, increases with alpha) and oscillatory cost (RHS, decreases with alpha)",
+    "alpha_star_extrapolated": NaN,
+    "gpt_prediction_lo": 1.16,
+    "gpt_prediction_hi": 1.19,
+    "within_prediction": false,
+    "by_delta": [],
+    "diagonal_analysis": {
+      "result": "NO interior minimum found on beta=alpha+delta diagonal for any delta in [0.001, 0.10]",
+      "reason": "gamma_R = -delta is alpha-independent to O(alpha), so drift CoV has no alpha dependence",
+      "boundary_minima": {
+        "delta=0.001": "minimum at alpha=1.4 (upper boundary)",
+        "delta>=0.005": "minimum at alpha=1.0 (lower boundary)"
+      },
+      "stationarity_equation_status": "INAPPLICABLE on diagonal - model assumption (drift increases with alpha) is false here",
+      "recommendation_for_gptv94": "The stationarity condition c1*p1*(alpha+d1)^(p1-1) = c2*p2*alpha^(-p2-1) should be derived for the FULL 2D landscape where beta is varied independently of alpha. On the diagonal beta=alpha+delta, gamma_R=-delta and the landscape is flat in alpha."
+    }
+  }
+}

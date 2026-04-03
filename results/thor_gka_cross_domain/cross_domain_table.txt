@@ -1,0 +1,19 @@
+Cross-Domain ΔF/T_geom Spectrum — GPT v94 Calculation 4
+========================================================================================================================
+
+#    Domain                 System                                             dF    T_geom    dF/T_geom Regime                   Reference                          
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+1    Meteorological         GKA tropical cyclones (N=184 storms)           3.0000   0.09053         33.1 Classical deterministic  Calc 1–3 (this paper); GKA dataset 
+2    Quantum optics         Rydberg superradiance SRC (Liang et al. PRL    0.4800   0.07071          6.8 Mesoscopic               Liang et al. PRL 2026 (Rydberg SRC 
+3    Chemistry              Soai autocatalytic asymmetric amplification    8.0200   0.15000         53.5 Classical deterministic  Soai et al. Nature 1995; Frank mode
+4    Condensed matter       Josephson junction transmon qubit              1.0000   0.02000         50.0 Classical deterministic  Koch et al. PRA 2007; standard tran
+5    Canonical QG           q-desics / Lorentzian bulk (LQG area gap)      1.0000   0.00000         1e70 Classical deterministic  LQG area spectrum (Rovelli & Smolin
+6    Analogue gravity       BEC acoustic black hole (Unruh radiation)      1.0000   0.10000         10.0 Mesoscopic               Steinhauer Nature Phys. 2016; Unruh
+7    Magnonic topology      Spin-wave chirality switching (nanomagnet)     1.0000   0.04000         25.0 Classical deterministic  Stoner-Wohlfarth model; magnon chir
+8    Topological QPT        Kitaev chain topological phase transition      1.0000   0.00862        116.0 Classical deterministic  Kitaev 2001; Mourik et al. Science 
+9    Statistical mechanics  Ising mean-field parity transition (near Tc)   1.0000   1.00000          1.0 Quantum stochastic       Landau & Lifshitz Stat. Phys. §146;
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Meteorological anchor: dF/T_geom = 33.1
+Regime boundaries: Quantum < 3 <= Mesoscopic < 15 <= Classical
+Uncertainty: +/- 0.5 log10 decades (50%% factor)

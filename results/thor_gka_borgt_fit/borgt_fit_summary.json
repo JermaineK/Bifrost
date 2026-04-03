@@ -1,0 +1,41 @@
+{
+  "data_source": "fallback_approximate",
+  "n_points": 12,
+  "bic_linear": -47.551457488999716,
+  "bic_broken": -64.67082141781411,
+  "delta_bic": 17.119363928814394,
+  "t_break_hours": 65.90435506711366,
+  "ci_lower_hours": 54.31513846010755,
+  "ci_upper_hours": 74.7548582477311,
+  "n_bootstrap_samples": 2000,
+  "overlaps_60_96h_window": true,
+  "overlaps_72h": true,
+  "lead_times": [
+    12.0,
+    24.0,
+    36.0,
+    48.0,
+    60.0,
+    72.0,
+    84.0,
+    96.0,
+    108.0,
+    120.0,
+    168.0,
+    240.0
+  ],
+  "margins": [
+    0.38,
+    0.33,
+    0.25,
+    0.18,
+    0.09,
+    -0.02,
+    0.05,
+    0.14,
+    0.19,
+    0.22,
+    0.26,
+    0.29
+  ]
+}

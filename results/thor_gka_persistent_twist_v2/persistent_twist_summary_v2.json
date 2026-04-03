@@ -1,0 +1,12 @@
+{
+  "basin_area_fraction": 1.0,
+  "sign_stability_at_alpha1": 1.0,
+  "sign_stability_at_alphastar": 1.0,
+  "tau_decay_at_alpha1": -0.058923894184858286,
+  "tau_decay_at_alphastar": -0.06300675783224269,
+  "basin_boundary_alpha_on_diagonal": null,
+  "deepest_basin_point": [
+    0.5,
+    1.449367088607595
+  ]
+}

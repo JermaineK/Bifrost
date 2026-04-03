@@ -1,0 +1,27 @@
+{
+  "calc": "1f-diagnosis",
+  "why_Wr_dominates_total": {
+    "reason": "Gauss double integral over [4pi,20pi] (~8 turns) has C(8,2)=28 inter-turn pairs, all contributing to Wr. Tw decays as s/theta (integrand tau*|r'| ~ s/theta). Ratio Wr/Tw ~ n_turns ~ 10-14.",
+    "Tw_scaling": "Tw_total ~ s*ln(20/4)/(2*pi) ~ 0.26*s",
+    "Wr_scaling": "Wr_total ~ n_turns^2 * (local Wr per pair) >> Tw"
+  },
+  "per_turn_analysis": {
+    "Tw_per_turn_scaling": "s/theta0",
+    "Wr_gauss_per_turn": "slightly exceeds Tw at all tested theta0",
+    "Wr_local_per_turn": "sin(phi)*cos(phi) = s*sqrt(1+theta0^2)/(1+theta0^2+s^2)",
+    "ratio_at_large_theta0": "Tw/Wr_local -> 1 for all s (no s-selection)",
+    "crossing_s_at_theta0_20pi": null
+  },
+  "unit_helix_analytic": {
+    "Tw_per_turn": "sin(phi) = s/sqrt(1+s^2)",
+    "Wr_per_turn": "sin(phi)*cos(phi) = s/(1+s^2)",
+    "Lk_eq_1_s": 0.8688369617644851,
+    "e_over_pi": 0.8652559794322651,
+    "abs_diff": 0.0035809823322200396,
+    "rel_pct": 0.41386392204647804,
+    "exact_relation_exists": false,
+    "origin": "s* = sqrt(P^2-1) where P = plastic constant (root of x^3=x+1)",
+    "at_s_star_Tw_over_Wr": 1.3247179572
+  },
+  "bottom_line": "The only clean, s-selecting Tw=Wr-type condition found is Lk=Tw+Wr=1 for the unit circular helix, which gives s*=0.868837 via the plastic constant. This is 0.414% from e/pi=0.865256. The proximity is notable but there is no exact algebraic relation between sqrt(P^2-1) and e/pi."
+}

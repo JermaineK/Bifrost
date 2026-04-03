@@ -1,0 +1,107 @@
+{
+  "metadata": {
+    "gpt_version": "v94",
+    "script": "thor_gka_spiral_basin.py",
+    "description": "Spiral survivorship basin and partition function",
+    "references": [
+      "GPT v93 Sec. 3, Eq. (13)-(19)",
+      "THOR: Alexandrov et al. 2024, LA-UR-24-24375",
+      "Truong et al. 2025, Phys. Rev. Materials (DOI: 10.1103/xrbw-xr49)"
+    ]
+  },
+  "grid_search": {
+    "alpha_min": 1.349999298279546,
+    "beta_min": 1.352766953906789,
+    "s_min": 0.027526822887161764,
+    "CoV_min": 0.0004867676397739728,
+    "basin_alpha_lo": 1.0,
+    "basin_alpha_hi": 1.35,
+    "basin_width": 0.3500000000000001,
+    "gpt_prediction_lo": 1.16,
+    "gpt_prediction_hi": 1.19,
+    "within_prediction": false,
+    "partition_function": {
+      "1.0": {
+        "Z_unnorm": 11516.296151772098,
+        "F": 0.19529424064753115,
+        "mean_alpha_under_Gibbs": 1.1726276160954734
+      },
+      "2.0": {
+        "Z_unnorm": 9641.185183414296,
+        "F": 0.37301328421225743,
+        "mean_alpha_under_Gibbs": 1.1706222579248584
+      },
+      "5.0": {
+        "Z_unnorm": 6213.7681708455275,
+        "F": 0.8122898268965867,
+        "mean_alpha_under_Gibbs": 1.1666933833124356
+      },
+      "10.0": {
+        "Z_unnorm": 3760.9085692376425,
+        "F": 1.3143967606491882,
+        "mean_alpha_under_Gibbs": 1.165028867842457
+      },
+      "20.0": {
+        "Z_unnorm": 2091.532300334514,
+        "F": 1.9011603742128238,
+        "mean_alpha_under_Gibbs": 1.167384200608828
+      },
+      "50.0": {
+        "Z_unnorm": 893.0936821548709,
+        "F": 2.752121125994976,
+        "mean_alpha_under_Gibbs": 1.17270032628042
+      }
+    }
+  },
+  "tensor_train": {
+    "alpha_min": 1.04375,
+    "beta_min": 1.0499999999999998,
+    "CoV_min": 0.0012725088340369661,
+    "reconstruction_err": 9.089246134070497e-05,
+    "tt_ranks": [
+      8,
+      8
+    ],
+    "eff_ranks": [
+      1,
+      1
+    ],
+    "compression_ratio": 7.8125,
+    "within_prediction": false,
+    "partition_function": {
+      "1.0": {
+        "F": 0.19289010829263373
+      },
+      "2.0": {
+        "F": 0.368574900429849
+      },
+      "5.0": {
+        "F": 0.8038291572265314
+      },
+      "10.0": {
+        "F": 1.3040249403835873
+      },
+      "20.0": {
+        "F": 1.8924365977296995
+      },
+      "50.0": {
+        "F": 2.7477343776955925
+      }
+    }
+  },
+  "gibbs_sampler": {
+    "alpha_mean": 1.1654270681204133,
+    "alpha_std": 0.0977026498800689,
+    "alpha_ci_lo": 1.009713906628288,
+    "alpha_ci_hi": 1.336446782508586,
+    "beta_T": 20.0,
+    "n_samples": 45000,
+    "accept_rate": 0.39076666666666665,
+    "within_prediction": true
+  },
+  "verification": {
+    "grid_vs_tt_alpha_delta": 0.30624929827954595,
+    "grid_vs_gibbs_alpha_delta": 0.1845722301591326,
+    "all_methods_within_prediction": false
+  }
+}

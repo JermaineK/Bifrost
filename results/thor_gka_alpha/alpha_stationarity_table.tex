@@ -1,0 +1,37 @@
+\begin{table}[ht]
+\centering
+\caption{Asymptotic Scaling Verification — GPT v94 Correction to Eq.~(15).
+Columns show numerically fitted power-law exponents for $\kappa(\theta)$, $\tau(\theta)$,
+and (\theta) = (\alpha/\theta)\kappa/\tau$ over $\theta \in [20\pi, 100\pi]$.
+All fits have ^2 = 1.000$. GPT Eq.~(15) predicts $\gamma_\kappa = -(1+\alpha)$
+and $\gamma_\tau = \delta - 1$; the actual exponents are $\gamma_\kappa = -\alpha$ and
+$\gamma_\tau = -(1+\alpha-\delta)$. The corrected hmtBcscaling is
+$\gamma_R = -\delta$, independent of $\alpha$.}
+\label{tab:asymptotic_correction}
+\begin{tabular}{cccccc}
+\hline\hline
+$\delta$ & $\gamma_\kappa^{\rm GPT}$ & $\gamma_\kappa^{\rm num}$ &
+$\gamma_\tau^{\rm GPT}$ & $\gamma_\tau^{\rm num}$ & $\gamma_R^{\rm num}$ \
+\hline
+/bin/bash.001$ & hmtBc(1+\alpha)$ & hmtBc\alpha$ & hmtBc0.999$ & hmtBc(1+\alpha-0.001)$ & hmtBc0.001$ \
+/bin/bash.005$ & hmtBc(1+\alpha)$ & hmtBc\alpha$ & hmtBc0.995$ & hmtBc(1+\alpha-0.005)$ & hmtBc0.005$ \
+/bin/bash.010$ & hmtBc(1+\alpha)$ & hmtBc\alpha$ & hmtBc0.990$ & hmtBc(1+\alpha-0.010)$ & hmtBc0.010$ \
+/bin/bash.030$ & hmtBc(1+\alpha)$ & hmtBc\alpha$ & hmtBc0.970$ & hmtBc(1+\alpha-0.030)$ & hmtBc0.030$ \
+/bin/bash.050$ & hmtBc(1+\alpha)$ & hmtBc\alpha$ & hmtBc0.950$ & hmtBc(1+\alpha-0.050)$ & hmtBc0.050$ \
+/bin/bash.100$ & hmtBc(1+\alpha)$ & hmtBc\alpha$ & hmtBc0.900$ & hmtBc(1+\alpha-0.100)$ & hmtBc0.100$ \
+\hline\hline
+\end{tabular}
+\medskip
+
+\textbf{Corrected asymptotic equations (replacing GPT Eq.~15):}
+337\kappa(\theta) \sim \theta^{-\alpha}, \qquad
+\tau(\theta) \sim \theta^{-(1+\alpha-\delta)}, \qquad
+R(\theta) \sim \alpha\,\theta^{-\delta}337
+
+\textbf{Key consequence:}
+$\gamma_R = -\delta$ is \emph{independent of} $\alpha$ at leading order.
+The stationarity condition $\partial_\alpha \mathrm{CoV} = 0$ therefore has no solution
+on the diagonal $\beta = \alpha + \delta$ with $\delta$ fixed;
+the previously observed $\alpha^* \in [1.16,1.19]$ must arise from the
+full two-dimensional $ landscape.
+\end{table}

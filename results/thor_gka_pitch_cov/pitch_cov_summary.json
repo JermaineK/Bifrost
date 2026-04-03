@@ -1,0 +1,34 @@
+{
+  "calc": "1d-v2",
+  "description": "Pitch angle CoV for lifted spiral, degeneracy diagnosis",
+  "objective": "CoV(phi) = std(phi)/mean(phi) where phi = arctan(s*beta*theta^(beta-alpha)/alpha)",
+  "theta_range": [
+    12.566370614359172,
+    62.83185307179586
+  ],
+  "n_theta": 2000,
+  "key_finding": {
+    "type": "DEGENERATE_OBJECTIVE",
+    "explanation": "CoV(phi) = 0 exactly whenever beta = alpha, for ALL (alpha, s). When beta=alpha, phi = arctan(s*beta/alpha) = arctan(s) = constant. So std(phi)=0 and CoV=0 trivially. The minimum is the entire 2D manifold {(alpha, beta, s) : beta=alpha}. No unique interior minimum exists.",
+    "landscape": "Ridge along beta=alpha, CoV grows as O(|beta-alpha|) off diagonal",
+    "power_law": "CoV ~ |delta| * log(theta_max/theta_min) for small delta",
+    "log_ratio": 1.6094379124341003
+  },
+  "natural_constants": {
+    "pi_over_e": 1.1557273497909217,
+    "e_over_pi": 0.8652559794322651,
+    "CoV_at_pioe_pioe_eopi": 1.5564938838317981e-16,
+    "CoV_at_eopi_eopi_eopi": 3.1129877676635963e-16,
+    "CoV_at_pioe_eopi_eopi": 0.12612715933184127,
+    "CoV_at_eopi_pioe_eopi": 0.0291198840440073,
+    "note": "pi/e and e/pi lie on the beta=alpha manifold and achieve CoV=0, but so does every other (alpha, s)."
+  },
+  "pitch_angle_on_diagonal": {
+    "formula": "phi = arctan(s) when beta=alpha (independent of alpha!)",
+    "note": "The pitch angle when beta=alpha depends only on s, not on alpha.",
+    "phi_at_s_eopi_degrees": 40.868193759086076,
+    "phi_at_s_pioe_degrees": 49.13180624091392,
+    "phi_at_s_1_degrees": 45.0
+  },
+  "what_next": "The free CoV(phi) objective is degenerate. Options: (1) Fix beta=alpha as a constraint and optimize a different quantity over (alpha, s). (2) Use a signed CoV or variance of phi-derivative (drift rate) instead of phi itself. (3) Impose a second scale-invariance condition (on another geometric quantity) to select a preferred (alpha, s) on the beta=alpha manifold."
+}
